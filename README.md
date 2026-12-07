@@ -33,9 +33,9 @@ Unlike large language models that rely on subword tokenization and billions of p
 
 The model learns to predict the next character based on the preceding context:
 
-\[
+${
 P(x_t \mid x_1,x_2,\ldots,x_{t-1})
-\]
+}$
 
 By learning these conditional probabilities, the model can generate new sequences of text one character at a time.
 
