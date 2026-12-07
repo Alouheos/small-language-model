@@ -260,12 +260,13 @@ The model is trained using the following methodology:
 
 Cross-entropy loss measures the difference between predicted next-character distributions and the actual target characters.
 
-\[
+
+${
 \mathcal{L} =
 -\frac{1}{N}
 \sum_{i=1}^{N}
 \log P(x_i \mid x_{<i})
-\]
+}$
 
 **Optimizer**
 
@@ -292,9 +293,10 @@ The model is evaluated using:
 
 Perplexity is calculated as:
 
-\[
+
+${
 \operatorname{Perplexity} = e^{\mathcal{L}_{validation}}
-\]
+}$
 
 ## Experimental Results
 
